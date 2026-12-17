@@ -16,7 +16,7 @@ export function EditorialProjectLayout({ children }: EditorialProjectLayoutProps
         <Link className="monogram" href="/" aria-label="Daniel Sanchez home"><Image src="/2.svg" alt="Daniel Sanchez" width={44} height={44} priority /></Link>
         <nav aria-label="Main navigation">
           <Link href="/#work">Work</Link><Link href="/#about">About</Link><Link href="/#contact">Contact</Link>
-          <a className="nav-cta" href="mailto:contact@djsanch.com">Let&apos;s talk <MoveUpRight size={14} /></a>
+          <a className="nav-cta" href="mailto:danieljohnhenrickd.sanchez@gmail.com">Let&apos;s talk <MoveUpRight size={14} /></a>
         </nav>
       </header>
       <main>{children}</main>

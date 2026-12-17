@@ -68,6 +68,12 @@ This guide will help you deploy your DJSanch Portfolio to Vercel.
 
 ## Environment Variables
 
+For the contact form to send email through Gmail, add these variables in Vercel:
+
+- `GMAIL_USER=danieljohnhenrickd.sanchez@gmail.com`
+- `GMAIL_APP_PASSWORD=your-16-character-gmail-app-password`
+- `CONTACT_RECIPIENT_EMAIL=danieljohnhenrickd.sanchez@gmail.com`
+
 If you need to add environment variables:
 
 1. **Via Vercel Dashboard**

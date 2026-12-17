@@ -7,6 +7,7 @@ import { siteUrl } from "@/lib/site"
 import { ProjectFolderCatalog } from "@/components/ui/project-folder-catalog"
 import { ServiceSlideshow } from "@/components/ui/animated-slideshow"
 import Certifications from "@/components/sections/certifications"
+import { PortfolioContactForm } from "@/components/portfolio-contact-form"
 
 const projects = [
   { name: "Big Bros Hawaiian Grill", type: "Hospitality · Web experience", image: "/projects/big-bros.png", href: "https://big-bros-hawaiian-grill.vercel.app/", number: "01", description: "A welcoming restaurant website that brings the menu and dining experience online." },
@@ -37,7 +38,7 @@ export default function Home() {
         url: siteUrl,
         image: `${siteUrl}/about-portrait.png`,
         jobTitle: ["Full-Stack Developer", "Network Engineer"],
-        email: "contact@djsanch.com",
+        email: "danieljohnhenrickd.sanchez@gmail.com",
         address: { "@type": "PostalAddress", addressLocality: "Davao City", addressCountry: "PH" },
         alumniOf: { "@type": "CollegeOrUniversity", name: "Mapúa Malayan Colleges Mindanao" },
         knowsAbout: ["Web Development", "Next.js", "React", "TypeScript", "Node.js", "Python", "Supabase", "PostgreSQL", "React Native", "Machine Learning", "Network Engineering"],
@@ -63,7 +64,7 @@ export default function Home() {
         <a className="monogram" href="#home" aria-label="Daniel Sanchez home"><Image src="/2.svg" alt="Daniel Sanchez" width={44} height={44} priority /></a>
         <nav aria-label="Main navigation">
           <a href="#work">Work</a><a href="#about">About</a><a href="#certifications">Credentials</a><a href="#contact">Contact</a>
-          <a className="nav-cta" href="mailto:contact@djsanch.com">Let&apos;s talk <MoveUpRight size={14} /></a>
+          <a className="nav-cta" href="mailto:danieljohnhenrickd.sanchez@gmail.com">Let&apos;s talk <MoveUpRight size={14} /></a>
         </nav>
         <details className="portfolio-mobile-menu">
           <summary aria-label="Toggle navigation menu">
@@ -74,7 +75,7 @@ export default function Home() {
             <a href="#about">About</a>
             <a href="#certifications">Credentials</a>
             <a href="#contact">Contact</a>
-            <a href="mailto:contact@djsanch.com">Let&apos;s talk</a>
+            <a href="mailto:danieljohnhenrickd.sanchez@gmail.com">Let&apos;s talk</a>
           </div>
         </details>
       </header>
@@ -133,9 +134,19 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="contact-section" id="contact" data-reveal><div><p className="eyebrow">Have something in mind?</p><h2>Let&apos;s make<br /><em>good things.</em></h2></div><div className="contact-action"><p>Open to thoughtful collaborations, challenging problems, and conversations about what&apos;s next.</p><a href="mailto:contact@djsanch.com">Start a conversation <ArrowUpRight size={16} /></a></div><span className="contact-asterisk" aria-hidden="true">✳</span></section>
+      <section className="contact-section" id="contact" data-reveal>
+        <div className="contact-heading">
+          <p className="eyebrow">Have something in mind?</p>
+          <h2>Let&apos;s make<br /><em>good things.</em></h2>
+          <p className="contact-email-copy">Or email <a href="mailto:danieljohnhenrickd.sanchez@gmail.com">danieljohnhenrickd.sanchez@gmail.com</a></p>
+        </div>
+        <div className="contact-action">
+          <PortfolioContactForm />
+        </div>
+        <span className="contact-asterisk" aria-hidden="true">✳</span>
+      </section>
 
-      <footer className="portfolio-footer"><span>© {new Date().getFullYear()} Daniel Sanchez</span><span>Designed with intention · Built for the web</span><div><a href="https://github.com/djsanch" aria-label="GitHub"><Github size={16} /></a><a href="https://linkedin.com/in/daniel-sanchez-8110b2252" aria-label="LinkedIn"><Linkedin size={16} /></a><a href="mailto:contact@djsanch.com" aria-label="Email"><Mail size={16} /></a></div></footer>
+      <footer className="portfolio-footer"><span>© {new Date().getFullYear()} Daniel Sanchez</span><span>Designed with intention · Built for the web</span><div><a href="https://github.com/djsanch" aria-label="GitHub"><Github size={16} /></a><a href="https://linkedin.com/in/daniel-sanchez-8110b2252" aria-label="LinkedIn"><Linkedin size={16} /></a><a href="mailto:danieljohnhenrickd.sanchez@gmail.com" aria-label="Email"><Mail size={16} /></a></div></footer>
     </main>
   )
 }

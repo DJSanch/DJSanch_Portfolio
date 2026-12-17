@@ -1,7 +1,9 @@
 import { NextResponse } from "next/server"
 import nodemailer from "nodemailer"
 
-const recipientEmail = "sanchezdaniel121603@gmail.com"
+const recipientEmail =
+  process.env.CONTACT_RECIPIENT_EMAIL?.trim() ||
+  "danieljohnhenrickd.sanchez@gmail.com"
 
 interface ContactPayload {
   name: string
@@ -11,6 +13,13 @@ interface ContactPayload {
 }
 
 const isValidEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
+const escapeHtml = (value: string) =>
+  value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;")
 
 export async function POST(request: Request) {
   try {
@@ -65,11 +74,11 @@ ${message}
 `,
       html: `
         <p>New message from your portfolio contact form.</p>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Subject:</strong> ${subject}</p>
+        <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+        <p><strong>Subject:</strong> ${escapeHtml(subject)}</p>
         <p><strong>Message:</strong></p>
-        <p>${message.replace(/\n/g, "<br />")}</p>
+        <p>${escapeHtml(message).replace(/\n/g, "<br />")}</p>
       `,
     })
 

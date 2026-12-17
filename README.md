@@ -152,7 +152,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Contact
 
-- **Email**: contact@djsanch.com
+- **Email**: danieljohnhenrickd.sanchez@gmail.com
 - **GitHub**: [@djsanch](https://github.com/djsanch)
 - **LinkedIn**: [DJSanch](https://linkedin.com/in/djsanch)
 

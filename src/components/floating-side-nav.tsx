@@ -19,7 +19,7 @@ export function FloatingSideNav() {
       <a href="#about" tabIndex={visible ? 0 : -1}>About</a>
       <a href="#certifications" tabIndex={visible ? 0 : -1}>Credentials</a>
       <a href="#contact" tabIndex={visible ? 0 : -1}>Contact</a>
-      <a className="floating-side-nav-cta" href="mailto:contact@djsanch.com" aria-label="Let's talk" tabIndex={visible ? 0 : -1}><MoveUpRight size={14} /></a>
+      <a className="floating-side-nav-cta" href="mailto:danieljohnhenrickd.sanchez@gmail.com" aria-label="Let's talk" tabIndex={visible ? 0 : -1}><MoveUpRight size={14} /></a>
     </nav>
   )
 }

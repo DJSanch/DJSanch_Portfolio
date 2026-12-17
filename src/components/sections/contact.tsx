@@ -76,8 +76,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "contact@djsanch.com",
-      href: "mailto:contact@djsanch.com",
+      value: "danieljohnhenrickd.sanchez@gmail.com",
+      href: "mailto:danieljohnhenrickd.sanchez@gmail.com",
     },
     {
       icon: Phone,

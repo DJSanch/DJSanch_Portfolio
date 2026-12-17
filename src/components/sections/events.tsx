@@ -36,7 +36,7 @@ const events = [
 const socialLinks = [
   { icon: Github, href: "https://github.com/djsanch", label: "GitHub" },
   { icon: Linkedin, href: "https://linkedin.com/in/daniel-sanchez-8110b2252", label: "LinkedIn" },
-  { icon: Mail, href: "mailto:contact@djsanch.com", label: "Email" },
+  { icon: Mail, href: "mailto:danieljohnhenrickd.sanchez@gmail.com", label: "Email" },
 ]
 
 const Events = () => {

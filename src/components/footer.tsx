@@ -8,7 +8,7 @@ const Footer = () => {
     { icon: Github, href: "https://github.com/djsanch", label: "GitHub" },
     { icon: Linkedin, href: "https://linkedin.com/in/djsanch", label: "LinkedIn" },
     { icon: Twitter, href: "https://twitter.com/djsanch", label: "Twitter" },
-    { icon: Mail, href: "mailto:contact@djsanch.com", label: "Email" },
+    { icon: Mail, href: "mailto:danieljohnhenrickd.sanchez@gmail.com", label: "Email" },
   ]
 
   return (

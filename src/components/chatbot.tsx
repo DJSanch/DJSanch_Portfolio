@@ -124,7 +124,7 @@ const Chatbot = () => {
 
     // Contact
     if (message.match(/(contact|email|reach|connect|linkedin|github|social)/)) {
-      return "You can reach Daniel through:\n• Email: contact@djsanch.com\n• LinkedIn: linkedin.com/in/daniel-sanchez-8110b2252\n• GitHub: github.com/djsanch\nYou can also use the contact form on this portfolio!"
+      return "You can reach Daniel through:\n• Email: danieljohnhenrickd.sanchez@gmail.com\n• LinkedIn: linkedin.com/in/daniel-sanchez-8110b2252\n• GitHub: github.com/djsanch\nYou can also use the contact form on this portfolio!"
     }
 
     // Resume
